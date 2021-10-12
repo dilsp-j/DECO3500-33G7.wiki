@@ -1,7 +1,7 @@
 # Conference Poster 
 Conference poster will detail your problem space, concept and process as captured on Github and present it for your peers, industry guests and general public in poster form at the end of semester exhibit. Posters should be created at A2 page size (420mm x 594mm) portrait orientation, and are meant to be read up close.
 
-#Promotional Material
+# Promotional Material
 
 # Our Team
 While initially formed as a six person group, we currently have seven members. Below you can find our team contract which introduces our members and outlines the expectations regarding communication and the plan for conflict resolution.
