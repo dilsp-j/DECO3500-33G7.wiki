@@ -1,5 +1,4 @@
-# Welcome
-You can find links to specific pages on the right cataloguing the work of Team 3+3=G7 for DECO3500.
+# Conference Poster & Promotional Material 
 
 # Our Team
 While initially formed as a six person group, we currently have seven members. Below you can find our team contract which introduces our members and outlines the expectations regarding communication and the plan for conflict resolution.
