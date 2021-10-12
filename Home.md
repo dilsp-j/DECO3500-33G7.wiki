@@ -6,7 +6,6 @@ While initially formed as a six person group, we currently have seven members. B
 
 [3+3=G7 Team Contract (Google Doc)](https://docs.google.com/document/d/1U8wa6ky3Z0WowN6D1DvgD7QwOE-uNpEKdq2drZek4RQ/edit?usp=sharing)
 
-
 # Proposal
 You can find our final submission for the proposal assessment below, additionally you will find a link to earlier concept brainstorming and to the our background research.
 
