@@ -1,5 +1,5 @@
 # Initial Ideation 
 
-# Design Solution 
-
 # Design Process 
+
+# Design Solution 
