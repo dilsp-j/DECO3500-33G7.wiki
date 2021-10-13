@@ -10,4 +10,4 @@ You can find our final submission for the proposal assessment below, additionall
 
 [Concept Brainstorming (Google Doc)](https://docs.google.com/document/d/1m_UmsFpg62J1_NQtCZiAxfIkDhIjaJRP5QiGhVJvCK4/edit?usp=sharing)
 
-[Background Research (Wiki)](https://github.com/dilsp-j/DECO3500-33G7/wiki/Background-Research)
+[Background Research (Wiki)](https://github.com/dilsp-j/DECO3500-33G7/wiki/Problem-&-System-Design-Opportunity)
