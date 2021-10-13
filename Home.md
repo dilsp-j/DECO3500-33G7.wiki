@@ -5,4 +5,4 @@ While initially formed as a six person group, we currently have seven members. B
 
 # Team Member Responsibility  
 
-# Meeting Stand up
+# Stand-up Meeting
