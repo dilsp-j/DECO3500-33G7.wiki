@@ -3,11 +3,3 @@ Conference poster will detail your problem space, concept and process as capture
 
 # Promotional Material
 
-# Proposal
-You can find our final submission for the proposal assessment below, additionally you will find a link to earlier concept brainstorming and to the our background research.
-
-[Team 3+3=G7 Proposal (Google Doc)](https://docs.google.com/document/d/1gSFSXUN_vVrR4G1xBu6usPh6cvdHBR25dz-psOLFwHg/edit?usp=sharing)
-
-[Concept Brainstorming (Google Doc)](https://docs.google.com/document/d/1m_UmsFpg62J1_NQtCZiAxfIkDhIjaJRP5QiGhVJvCK4/edit?usp=sharing)
-
-[Background Research (Wiki)](https://github.com/dilsp-j/DECO3500-33G7/wiki/Problem-&-System-Design-Opportunity)
