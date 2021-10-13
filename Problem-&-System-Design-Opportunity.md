@@ -36,3 +36,6 @@ The key insights from these interviews can be found in the link below, with the 
 [Initial Interview Insights (Google Doc)](https://docs.google.com/document/d/1rmichVwl_QMsABfvLWa7NB9Oalj1pYZWJtBFNHKhox0/edit?usp=sharing)
 
 [Exploratory Interview Data Folder (Google Drive)](https://drive.google.com/drive/folders/1HvZhhz-tY8ufmMq22FDwRKMMAXlR74vG?usp=sharing)
+
+# Problem & Design opportunity 
+
