@@ -5,11 +5,12 @@ While initially formed as a six person group, we currently have seven members. B
 
 # Team Member Responsibility  
 
-Team Leader Julian Sunde (45302899)
-Zhen Zhou (46225678)
-Kwong Kit Tsang [Ivan] (45067330)
-Calvin John Shaji (45570858)
-Jie Hu [Eileen] (44188694)
-Richard Watson (47087444)
+**Team Members**
+1. Team Leader Julian Sunde (45302899)
+2. Zhen Zhou (46225678)
+3. Kwong Kit Tsang [Ivan] (45067330)
+4. Calvin John Shaji (45570858)
+5. Jie Hu [Eileen] (44188694)
+6. Richard Watson (47087444)
 
 # Stand-up Meeting
