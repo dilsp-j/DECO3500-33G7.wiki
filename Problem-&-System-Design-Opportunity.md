@@ -57,8 +57,4 @@ From student's perspective, one of the main problem is that they generally found
 
 Therefore, the design opportunity for this proposal concerns improving online educational experiences for teaching professionals and students. Both groups have expressed dissatisfaction with online systems as they do not presently generate comparably positive outcomes to in-person learning situations.There appears to be an opportunity to solve the online educational conundrum for both the educator and those being educated. For the educator, the primary opportunity is related to student engagement. For the student, primary opportunities related to a reward system and increased peer social interactions. If these three areas were able to be improved, it is thought that the online educational experience would produce preferable results as never seen before.
 
-
-
-
-
 [First Project Proposal (Google Doc)](https://docs.google.com/document/d/1gSFSXUN_vVrR4G1xBu6usPh6cvdHBR25dz-psOLFwHg/edit#)
