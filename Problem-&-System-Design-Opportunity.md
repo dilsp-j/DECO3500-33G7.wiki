@@ -51,8 +51,10 @@ So far, we have conducted critiques of existing solutions like Zoom, Ed Discussi
 
 From teacher's perspective, they overwhelmingly prefer for students to have cameras on because it helps them to gauge the situation more clearly. Because with the camera on they can often tell if people are listening and understanding and it helps them to alter their delivery to suit student needs.
 
-From student's perspective 
+From student's perspective, one of the main problem is that they generally found it is much harder to make friends in an online educational setting. This is important because peer relationships help with student learning. People tend to engage more with people they already know rather than people they do not, which is often required in situations such as during breakout sessions. Students also find support from peers they study with, being able to discuss content with one another and encouraging each other to succeed.
 
-The design opportunity for this proposal concerns improving online educational experiences for teaching professionals and students. Both groups have expressed dissatisfaction with online systems as they do not presently generate comparably positive outcomes to in-person learning situations. 
+Therefore, the design opportunity for this proposal concerns improving online educational experiences for teaching professionals and students. Both groups have expressed dissatisfaction with online systems as they do not presently generate comparably positive outcomes to in-person learning situations.There appears to be an opportunity to solve the online educational conundrum for both the educator and those being educated. For the educator, the primary opportunity is related to student engagement. For the student, primary opportunities related to a reward system and increased peer social interactions. If these three areas were able to be improved, it is thought that the online educational experience would produce preferable results as never seen before.
+
+
 
 [First Project Proposal (Google Doc)](https://docs.google.com/document/d/1gSFSXUN_vVrR4G1xBu6usPh6cvdHBR25dz-psOLFwHg/edit#)
