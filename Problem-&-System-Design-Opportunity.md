@@ -6,6 +6,7 @@ We completed a number of literature reviews to learn more about the online educa
 [Literature Reviews (Google Doc)](https://docs.google.com/document/d/1eAZj271yMAQSMiwqZWjkUPKPefGeAMDj_yEO5BTj8xM/edit?usp=sharing)
 
 **Critiques of Existing Solutions**
+
 In addition to literature reviews, we have also done a number of critiques of existing solutions found in the market, including Zoom,Ed Discussion, Miro, Discord, Microsoft Teams, and Gather Town. For this, we used several heuristics frameworks along with personal opinion. 
 
 In summary, for an online educational social platform, none of them have lived up to expectations so far. The major disadvantages of those online learning platforms are that the users feel less engaged or direct interaction during the online environment which we have mentioned in the most interview results. Some of them have only one function, such as Zoom or Miro, and some of them do not have a good balance between learning and socialising, such as Gather. For example, the breakout room settings, video backgrounds and filters in Zoom, the creative way Miro works, or the real-world simulation of the Gather platform and its gameplay elements. What users’ needs is to interact in the learning process, especially for the required direct learning practices.
