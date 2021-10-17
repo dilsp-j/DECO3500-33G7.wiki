@@ -12,6 +12,8 @@ Concept 3: Students can be rewarded for online actions such as participation, ex
 
 # Design Process & Solutions
 
+**Low-fidelity Mock-up**
+
 **Stage 2 User Evaluation**
 
 We decided to use Think Aloud and User Interview for both students and educators. Below is a link to the Think Aloud tasks  and Interview questions.
@@ -29,5 +31,7 @@ The key insights overview of Interview:
 [User Interview Key Insights of students (Google Doc)](https://docs.google.com/document/d/1CwCLShS6qIg6iS-m7C0dMc09mJk3CCgCVHTe3FcOE4g/edit)
 
 [User Interview Key Insights of educators (Google Doc)](https://drive.google.com/drive/folders/1VySMK4qC8VqSLQ6Ll8RDhh1UzDuLdkNt)
+
+**High-fidelity Mock-up**
 
 # Limitations 
