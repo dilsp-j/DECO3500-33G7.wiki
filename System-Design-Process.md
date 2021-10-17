@@ -9,6 +9,6 @@ Concept 2: To address the 2D ‘virtual café’ within the application to impro
 
 Concept 3: Students can be rewarded for online actions such as participation, exceptional involvement in class or in the forums. his could take various forms, such as digital accessories (like a hat) for the AR avatar or it could give currency or reward to be used in the online social section (as proposed in Concept 2). There may also be leader board for rewards.
 
-# Design Process 
+# Design Process & Solutions
 
-# Design Solution 
+# Limitations 
