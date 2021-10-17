@@ -18,11 +18,10 @@ While initially formed as a six person group, we currently have seven members. B
 We are planning to break this project into five main phases which would help us to keep on track and create smaller goals to be done to finish the tasks more efficiently. 
 
 The five main phases are going to be:
-•	Initial Requirements & Design
-•	Prototype Building 
-•	Initial User Testing and Evaluation
-•	Prototype Improvement and Further Evaluation
-•	Final Prototype 
+1. Initial Requirements & Design 
+2. Prototype Building 
+3. User Testing and Evaluation
+4. Prototype Improvement and Further Evaluation
+5. Final Prototype Deployment 
  
-
 # Stand-up Meeting
