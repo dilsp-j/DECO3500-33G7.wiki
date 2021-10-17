@@ -10,8 +10,18 @@ Concept 2: To address the 2D ‘virtual café’ within the application to impro
 Concept 3: Students can be rewarded for online actions such as participation, exceptional involvement in class or in the forums. his could take various forms, such as digital accessories (like a hat) for the AR avatar or it could give currency or reward to be used in the online social section (as proposed in Concept 2). There may also be leader board for rewards.
 
 # Design Process & Solutions
-We decided to use Think Aloud and User Interview Evaluation for both students and educators. 
+
+**Stage 2 User Evaluation
+
+We decided to use Think Aloud and User Interview Evaluation for both students and educators. Below is a link to the Think Aloud tasks  and Interview questions.
 
 [Stage 2 Tasks & Interview Questions (Google Doc)](https://docs.google.com/document/d/11P72M60B_WZeOMh1ulft4VnjGLBQ--2yESUGty_W_s4/edit#heading=h.u3x1fah9cmum)
+
+The key insights overview of Think Aloud: 
+
+The key insights overview of Interview: 
+
+
+
 
 # Limitations 
