@@ -19,7 +19,7 @@ We are planning to break this project into five main phases which would help us 
 
 The five main phases are going to be:
 1. Initial Requirements & Design 
-2. Prototype Building 
+2. First stage of Prototype Building 
 3. User Testing and Evaluation
 4. Prototype Improvement and Further Evaluation
 5. Final Prototype Deployment 
