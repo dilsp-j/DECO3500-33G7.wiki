@@ -13,15 +13,20 @@ Concept 3: Students can be rewarded for online actions such as participation, ex
 
 **Stage 2 User Evaluation
 
-We decided to use Think Aloud and User Interview Evaluation for both students and educators. Below is a link to the Think Aloud tasks  and Interview questions.
+We decided to use Think Aloud and User Interview for both students and educators. Below is a link to the Think Aloud tasks  and Interview questions.
 
 [Stage 2 Tasks & Interview Questions (Google Doc)](https://docs.google.com/document/d/11P72M60B_WZeOMh1ulft4VnjGLBQ--2yESUGty_W_s4/edit#heading=h.u3x1fah9cmum)
 
 The key insights overview of Think Aloud: 
 
+[Think Aloud Key Insights of students (Google Doc)](https://docs.google.com/document/d/19EO81OUjMHGLeOCKVku9StT8Gq4AdX3NYruHddHkEsk/edit)
+
+[Think Aloud Key Insights of educators (Google Doc)](https://drive.google.com/drive/folders/1VySMK4qC8VqSLQ6Ll8RDhh1UzDuLdkNt)
+
 The key insights overview of Interview: 
 
+[User Interview Key Insights of students (Google Doc)](https://docs.google.com/document/d/1CwCLShS6qIg6iS-m7C0dMc09mJk3CCgCVHTe3FcOE4g/edit)
 
-
+[User Interview Key Insights of educators (Google Doc)](https://drive.google.com/drive/folders/1VySMK4qC8VqSLQ6Ll8RDhh1UzDuLdkNt)
 
 # Limitations 
