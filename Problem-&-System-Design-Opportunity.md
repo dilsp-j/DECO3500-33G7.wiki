@@ -55,4 +55,4 @@ From student's perspective
 
 The design opportunity for this proposal concerns improving online educational experiences for teaching professionals and students. Both groups have expressed dissatisfaction with online systems as they do not presently generate comparably positive outcomes to in-person learning situations. 
 
-
+[First Project Proposal (Google Drive)] (https://docs.google.com/document/d/1gSFSXUN_vVrR4G1xBu6usPh6cvdHBR25dz-psOLFwHg/edit#)
