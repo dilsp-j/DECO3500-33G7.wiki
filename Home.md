@@ -7,11 +7,20 @@ While initially formed as a six person group, we currently have seven members. B
 
 **Team Members**
 1. Team Leader Julian Sunde (45302899)
+
+As team leader, I managed team organisation and task distribution during the semester. I contributed some of our initial Literature Reviews from my previous individual assessment, from there I took part in the collection of initial interview results by interviewing 1 student and 2 staff using the questions we all came up with. I also completed the heuristic evaluation of Microsoft Teams. For the proposal, I worked with Eileen to compile the research to that point for key insights. I then made most of our mock-ups and worked with the team to finalise design specifications. I also worked with Calvin to create our Figma prototype for testing, and again tested/interviewed 1 student and 1 tutor. Lastly, I coded the Story Space, Pictionary and Reward Store for our proof-of-concept website prototype.
+
 2. Zhen Zhou (46225678)
 3. Kwong Kit Tsang [Ivan] (45067330)
 4. Calvin John Shaji (45570858)
 5. Jie Hu [Eileen] (44188694)
+
 6. Richard Watson (47087444)
+
+I contributed several reviews on relevant academic literature (my work was directly related to this field) and conducted interviews with a tutor and student, which I then analysed for themes and values. I researched and found a set of heuristics related to social internet services and then used them to evaluate Miro. During a short period of ideation, I suggested the three main ideas for our concept (AR avatars, online social hub and  rewards system) which I then added into the Design Opportunities & Justification    section which I produced with Calvin and Jing in the proposal. 
+I conducted some further background research on relevant areas, helped create stage two interview questions and conducted an interview with a tutor and a student along with a Think Aloud evaluation with the student.
+I analysed all stage two interview and Think Aloud data, producing key insights for further development, which I then presented during the week 10 stand up presentation.
+Finally I coded the Hub page and Teaching space schedule and produced the A2 poster and one minute oral pitch for the presentation.
 
 # Our Plan of Work 
 
