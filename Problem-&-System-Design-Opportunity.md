@@ -18,6 +18,7 @@ Due to time constraints, we weren't able to settle on a single format, but we di
 [Heuristics Folder (Google Drive)](https://drive.google.com/drive/folders/1vrBnQtcfmQHRI7BWSvLqrmYo_RmhGTsx?usp=sharing)
 
 **Initial Interviews**
+
 To gain a more personal experience-based understanding of the domain and its issues, we also conducted interviews with students, teachers, and tutors. Below are the topic questions we used to inform our interview discussions:
 
 **Students**
@@ -47,6 +48,7 @@ For instance, with Zoom, one of the major issues for concern were students turni
 [Exploratory Interview Data Folder (Google Drive)](https://drive.google.com/drive/folders/1HvZhhz-tY8ufmMq22FDwRKMMAXlR74vG?usp=sharing)
 
 # Problem & Design opportunity 
+
 So far, we have conducted critiques of existing solutions like Zoom, Ed Discussions, Miro, Discord and MS Teams. All the aforementioned platforms have helped users to collaborate in meaningful ways that allowed education to continue via online spaces. They each have their own pros and cons, but we tried to focus on the cons to understand how they could’ve possibly hindered the ability to make good social interactions. 
 
 From teacher's perspective, they overwhelmingly prefer for students to have cameras on because it helps them to gauge the situation more clearly. Because with the camera on they can often tell if people are listening and understanding and it helps them to alter their delivery to suit student needs.
