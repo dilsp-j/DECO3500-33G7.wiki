@@ -32,6 +32,6 @@ The key insights overview of Interview: (overview summary)
 
 [User Interview Key Insights of educators (Google Doc)](https://drive.google.com/drive/folders/1VySMK4qC8VqSLQ6Ll8RDhh1UzDuLdkNt)
 
-**High-fidelity Mock-up**
+**How we response to the feedbacks in High-fidelity Mock-up**
 
 # Limitations 
