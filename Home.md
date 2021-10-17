@@ -13,4 +13,16 @@ While initially formed as a six person group, we currently have seven members. B
 5. Jie Hu [Eileen] (44188694)
 6. Richard Watson (47087444)
 
+# Our Plan of Work 
+
+We are planning to break this project into five main phases which would help us to keep on track and create smaller goals to be done to finish the tasks more efficiently. 
+
+The five main phases are going to be:
+•	Initial Requirements & Design
+•	Prototype Building 
+•	Initial User Testing and Evaluation
+•	Prototype Improvement and Further Evaluation
+•	Final Prototype 
+ 
+
 # Stand-up Meeting
