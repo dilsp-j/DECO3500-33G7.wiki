@@ -7,7 +7,7 @@ Concept 1: We suggested to use AR filters for students on Camera could be a pote
 Concept 2: To address the 2D ‘virtual café’ within the application to improve the issues of difficulties relating to online relationship with other students. 
 
 Concept 3: Students can be rewarded for online actions such as participation, exceptional involvement in class or in the forums. his could take various forms, such as digital accessories (like a hat) for the AR avatar or it could give currency or reward to be used in the online social section (as proposed in Concept 2). There may also be leader board for rewards.
-
+![Hub](https://github.com/dilsp-j/DECO3500-33G7/blob/main/1-Hub.png?raw=true)
 
 # Design Process 
 
