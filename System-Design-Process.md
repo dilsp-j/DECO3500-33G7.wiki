@@ -20,7 +20,7 @@ This is the landing page for the user when they login to their account. The pers
 
 2. ‘2D Virtual café space’ Discussion table & Gaming system
 The ‘2D virtual space’ and the Gaming section are the two main areas that we have designed for improving social interaction of users with others. 
-
+![‘2D Virtual café space’ Discussion table ](https://github.com/dilsp-j/DECO3500-33G7/blob/main/Low-%20Fidelity%20Mock-up/2D%20virtual%20cafe.jpg?raw=true)
 
 3. Teaching Space 
 4. Reward System 
