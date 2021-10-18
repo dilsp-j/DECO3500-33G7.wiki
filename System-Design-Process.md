@@ -24,6 +24,8 @@ The ‘2D virtual space’ and the Gaming section are the two main areas that we
 ![Gaming system](https://github.com/dilsp-j/DECO3500-33G7/blob/main/Low-%20Fidelity%20Mock-up/Game%20system.jpg?raw=true)
 
 3. Teaching Space 
+![Teaching Space - AR Avatar](https://github.com/dilsp-j/DECO3500-33G7/blob/main/Low-%20Fidelity%20Mock-up/Teacher%20space1.jpg?raw=true)
+
 4. Reward System 
 
 5. Landing page layout updated
