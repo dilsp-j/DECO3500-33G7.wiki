@@ -15,18 +15,22 @@ Concept 3: Students can be rewarded for online actions such as participation, ex
 **Low-fidelity Mock-up**
 
 1. Landing page 
+
 This is the landing page for the user when they login to their account. The personal course timetable will be shown in the left side bar once the user sign-up an account and fill out their information. Users can enter their class sections and join the discussion table (‘2D visual café space’) at any time after class.
 ![Landing page](https://github.com/dilsp-j/DECO3500-33G7/blob/main/Low-%20Fidelity%20Mock-up/Landing%20page.jpg?raw=true)
 
 2. ‘2D Virtual café space’ Discussion table & Gaming system
+
 The ‘2D virtual space’ and the Gaming section are the two main areas that we have designed for improving social interaction of users with others. 
 ![‘2D Virtual café space’ Discussion table ](https://github.com/dilsp-j/DECO3500-33G7/blob/main/Low-%20Fidelity%20Mock-up/2D%20virtual%20cafe.jpg?raw=true)
 ![Gaming system](https://github.com/dilsp-j/DECO3500-33G7/blob/main/Low-%20Fidelity%20Mock-up/Game%20system.jpg?raw=true)
 
 3. Teaching Space 
 ![Teaching Space - AR Avatar](https://github.com/dilsp-j/DECO3500-33G7/blob/main/Low-%20Fidelity%20Mock-up/Teacher%20space1.jpg?raw=true)
+![Teaching Space - Other features ](https://github.com/dilsp-j/DECO3500-33G7/blob/main/Low-%20Fidelity%20Mock-up/Teacher%20space.jpg?raw=true)
 
 4. Reward System 
+
 
 5. Landing page layout updated
 
