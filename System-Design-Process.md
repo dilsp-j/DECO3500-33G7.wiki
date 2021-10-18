@@ -61,7 +61,7 @@ The key insights overview of Interview: (overview summary)
 
 **Activities:** Based on the feedback from our interviews, we have decided that the Games and Activities will consist of a Drawing Game, like Pictionary; a Card Game, like Uno or Poker; a Groupwatch Space, with currency-redeemable movies; and a Choose Your Own Adventure space.
 
-**Social Tables:**Below is an updated mock-up of the Hub Space based on student feedback in testing that it was not clear what the Social Tables were or what the ‘+’ button did.
+**Social Tables:** Below is an updated mock-up of the Hub Space based on student feedback in testing that it was not clear what the Social Tables were or what the ‘+’ button did.
 
 
 # Limitations 
