@@ -14,6 +14,18 @@ Concept 3: Students can be rewarded for online actions such as participation, ex
 
 **Low-fidelity Mock-up**
 
+1. Landing page 
+This is the landing page for the user when they login to their account. The personal course timetable will be shown in the left side bar once the user sign-up an account and fill out their information. Users can enter their class sections and join the discussion table (‘2D visual café space’) at any time after class.
+
+2. ‘2D Virtual café space’ Discussion table & Gaming system
+The ‘2D virtual space’ and the Gaming section are the two main areas that we have designed for improving social interaction of users with others. 
+
+3. Teaching Space 
+4. Reward System 
+
+5. Landing page layout updated
+
+
 **Stage 2 User Evaluation**
 
 We decided to use Think Aloud and User Interview evaluation methods for both students and educators. Below is a link to the Think Aloud tasks  and Interview questions.
