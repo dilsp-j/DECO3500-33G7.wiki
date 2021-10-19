@@ -108,4 +108,6 @@ Each student will be represented by an AR avatar, functioning similar to Memojis
 
 Below is a link to the detail design specifications 
 
+[Concept Design Specifications (Google Doc)](https://docs.google.com/document/d/1U8wa6ky3Z0WowN6D1DvgD7QwOE-uNpEKdq2drZek4RQ/edit?usp=sharing)
+
 # Limitations 
