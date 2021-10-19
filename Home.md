@@ -28,6 +28,10 @@ I conducted some further background research on relevant areas, helped create st
 I analysed all stage two interview and Think Aloud data, producing key insights for further development, which I then presented during the week 10 stand up presentation.
 Finally I coded the Hub page and Teaching space schedule and produced the A2 poster and one minute oral pitch for the presentation.
 
+**7. Jing Feng (45722853)**
+
+My individual literature reviews did not directly contribute to the team, but I have conducted an interview with a student and conducted insights about it. According to the research I found,  I used a set of heuristics evaluation theories to evaluate Ed discussion on its interface and features. For the proposal, I worked with Richard and Calvin to produce the Design Opportunities and Justification section where I complete the evaluation of existing solutions. I completed the initial prototype using Axure including the homepage, social table, tutorial space, and the fun game.  I helped test Julian's prototype with one student and one teacher. Based on that I completed my think-aloud evaluation. After that, I completed the evaluation against the ethical framework based on the social mobile theory. Finally, I coded the initial version of  the whiteboard space, and everything about the tutorial space including features like Share screen, Ask a question and Raise hand.
+
 # Our Plan of Work 
 
 We are planning to break this project into five main phases which would help us to keep on track and create smaller goals to be done to finish the tasks more efficiently. 
