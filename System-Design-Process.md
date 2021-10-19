@@ -69,6 +69,38 @@ The key insights overview of Interview: (overview summary)
 
 **High-fidelity Mock-up**
 
+**1. Landing page**
+When the user logs in to our system, they will be able to view available Social Tables, join their tutorial classes, access various games and activities, as well as other external resources. This will serve as the landing space for each separate course the student is taking.
+
+This approach was inspired by ‘Gather.Town’, which provides an immersive space where users can move their characters around to interact with different meetings and spaces. By doing this, it allows for greatly increased social presence and immersion in the space, which in turn can increase motivation and engagement. However, ‘Gather.Town’ solely provides the ability for meetings, and no other functions such as rewards and activities. Our interviews also identified that students currently have some frustration with needing to use multiple separate tools for communication and organisation, this solution addresses this by placing all the key information on the hub and providing easy access to any external resources.
+
+**2. ‘2D Virtual café space’ Discussion table & Gaming system**
+
+From the landing page, there will be multiple ‘tables’ that students can join. These tables will function similarly to Zoom breakout rooms, in that students will be able to have voice conversations - using the AR avatars or video feeds for visual feedback - while also having access to a shared whiteboard, screen sharing capabilities, the ability to send files, and the ability to join a game together. To encourage social interaction and collaboration, these spaces will not feature text-based chats.
+
+The decision to include these social spaces was in direct response to interviews, where it was clear that students currently rely on external services such as Messenger to communicate with classmates. 
+
+The solution will also include a range of social games and activities - such as an art space. These will serve as an icebreaker to assist in improving student interaction in other aspects of the experience. They also serve as a motivation for attending class, as they are one of the places where rewards can be used. 
+
+**3. Teaching Space** 
+
+In addition to Social Tables, students will also be able to join tutorial classes with their tutors/teachers in set-aside Teaching Spaces. The tutor/teacher will have an elevated position in the room, controlling permissions for shared whiteboards and file sharing. Otherwise, these spaces will function similarly to the Social Tables. As Teaching Spaces require a tutor/teacher present, they will run on a schedule where students can only join during set class times. During scheduled teaching times, social tables and games/activities become inactive to class-enrolled students to encourage attendance.
+
+When designing these spaces compared to the Social Tables, we put particular emphasis on tutor/teacher interview insights. Tutors felt that they struggled to gauge the reactions or engagement of students, as they would generally have their cameras off - something which the AR avatars address. They also mentioned that during classes, the chat would be primarily used, which led to slow response times - as there is no text-chat, this should be less of an issue in our solution. Lastly, they expressed a preference for simpler, focused solutions like Zoom or Miro over more complex and feature rich experiences, like Teams or Discord as they are easier to use and less distracting - our design is based on the features found currently in Zoom.
+
+**4. Reward System**
+
+Students will receive ‘currency’ as a reward for attending and participating in tutorial class sessions. All students will receive currency for attendance, but additional participation-based rewards will require the involvement of the tutors/teachers - something which likely requires more research through future interviews. This currency would then be used to purchase cosmetic accessories for students’ AR avatars or game experiences, the aim being to improve student engagement in their studies online. Rewards would have varying prices providing students the choice of buying many cheap or a few expensive items. A ‘random item’ option would also be included for students who would like to chance getting an expensive item, rather than saving up. We chose to have the currency be distributed in class and the rewards to be cosmetic rather than giving currency in the games to avoid students neglecting their studies for the social games. 
+
+**5. Student Profiles & Friend System**
+
+Each student will have their own profile, here they will be able to customise their AR avatar, view their name, their degree, their major(s), and which tutorial class they are in. Additionally, students will be able to earn badges, such as ‘perfect attendance’, which will be visible on their profile.
+
+In any area of the experience, students will be able to click on another student’s profile to view their information and send them a friend request. Students will be able to view a list of their friends who share the same course and can invite them to Social Tables or games and activities. Friends will only appear in a course’s friends list if both students share the same course, however, friendships will be university-wide which allows for friends made in one course to carry forward when those same two students again share a course. This decision was made to keep conversations contained to a course cohort, while also allowing people who already know each other to easily reconnect - as our interviews found that students spoke more around those they knew well. 
+
+**6. AR Avatars**
+
+Each student will be represented by an AR avatar, functioning similar to Memojis on iOS. These avatars will be able to track students’ facial expressions without requiring them to ‘turn on their camera’, something which our interview results found students were reluctant to do. This will enable more natural conversations between students while also allowing tutors/teachers to gain visual feedback. Users will only have the option to use either AR avatars or their video feed; this is to ensure that social presence and student engagement is maintained without requiring students to have their face visible.
 
 
 # Limitations 
