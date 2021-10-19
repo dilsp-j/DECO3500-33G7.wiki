@@ -106,4 +106,6 @@ In any area of the experience, students will be able to click on another student
 
 Each student will be represented by an AR avatar, functioning similar to Memojis on iOS. These avatars will be able to track students’ facial expressions without requiring them to ‘turn on their camera’, something which our interview results found students were reluctant to do. This will enable more natural conversations between students while also allowing tutors/teachers to gain visual feedback. Users will only have the option to use either AR avatars or their video feed; this is to ensure that social presence and student engagement is maintained without requiring students to have their face visible.
 
+Below is a link to the detail design specifications 
+
 # Limitations 
