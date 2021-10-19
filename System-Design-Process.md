@@ -79,7 +79,7 @@ This approach was inspired by ‘Gather.Town’, which provides an immersive spa
 **2. ‘2D Virtual café space’ Discussion table & Gaming system**
 
 From the landing page, there will be multiple ‘tables’ that students can join. These tables will function similarly to Zoom breakout rooms, in that students will be able to have voice conversations - using the AR avatars or video feeds for visual feedback - while also having access to a shared whiteboard, screen sharing capabilities, the ability to send files, and the ability to join a game together. To encourage social interaction and collaboration, these spaces will not feature text-based chats. The decision to include these social spaces was in direct response to interviews, where it was clear that students currently rely on external services such as Messenger to communicate with classmates. 
-
+![‘2D Virtual café space’ Discussion table ](https://github.com/dilsp-j/DECO3500-33G7/blob/main/WikiContent/High-Fidelity%20Mock-up/Social%20Table.png?raw=true)
 
 The solution will also include a range of social games and activities - such as an art space. These will serve as an icebreaker to assist in improving student interaction in other aspects of the experience. They also serve as a motivation for attending class, as they are one of the places where rewards can be used. 
 
