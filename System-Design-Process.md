@@ -11,9 +11,9 @@ There are three system design concepts in conclusion:
 
 ![](https://github.com/dilsp-j/DECO3500-33G7/blob/main/WikiContent/Concept%20image.png?raw=true)
 
-# Evaluation on three concepts based on the ethical framework
+# Three system concepts against Ethical Framework
 
-Below is a link to the detailed evaluation against the ethical framework
+Due to the word limit in Wiki page, below is a link to the detailed evaluation against the ethical framework
 
 [Evaluation against the ethical framework (Google Doc)](https://drive.google.com/drive/folders/1zDAWCSYU_4w9OfRK9iwiKQ-lug2xyXIf)
 
