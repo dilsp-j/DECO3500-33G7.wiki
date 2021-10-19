@@ -21,7 +21,8 @@ My individual literature reviews did not contribute directly to the team, howeve
 
 **5. Jie Hu [Eileen] (44188694)**
 
-I have contributed some initial design concepts from my literature reviews of previous individual assessment, such as the reward and gaming system. Besides, during the initial product exploratory stage, I have done interview with 2 students by using questions. I also completed the heuristic evaluation of ‘Gather Town’. For the proposal, I have finished the key insights which found from our research and the heuristic evaluation of existing products with Julian. During the low-fidelity mock-up stage, I have provided the system design suggestions from Gather Town and assisted Julian to collect the user evaluation results by interviewing 2 students. Lastly, I did not directly contribute a lot during the final prototype mock-up coding part. Because I have assigned to organise the project documentations and do the Wiki page in Github. 
+I have contributed some initial design ideas on relevant academic literature reviews from my previous individual assessment, such as the reward and gaming system. Besides, during the initial product exploratory stage, I have done interview with 2 students by using questions. I also used the heuristics evaluation theories to completed evaluation of 'Gather Town' ‘s interface and features. In the first project proposal, I have pointed out the key insights from the evaluation of existing solutions 
+During the low-fidelity mock-up stage, I have provided some design suggestions of social aspects (online social hub) from 'Gather Town' and assisted Julian to collect the user testing results with 2 students from the low-fidelity prototype. I did not directly contribute a lot in final prototype mock-up coding part. I have assigned to organise the project documentations and do the Wiki page in Github.
 
 **6. Richard Watson (47087444)**
 
