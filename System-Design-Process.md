@@ -100,10 +100,10 @@ Students will receive ‘currency’ as a reward for attending and participating
 Each student will have their own profile, here they will be able to customise their AR avatar, view their name, their degree, their major(s), and which tutorial class they are in. Additionally, students will be able to earn badges, such as ‘perfect attendance’, which will be visible on their profile.
 
 In any area of the experience, students will be able to click on another student’s profile to view their information and send them a friend request. Students will be able to view a list of their friends who share the same course and can invite them to Social Tables or games and activities. Friends will only appear in a course’s friends list if both students share the same course, however, friendships will be university-wide which allows for friends made in one course to carry forward when those same two students again share a course. This decision was made to keep conversations contained to a course cohort, while also allowing people who already know each other to easily reconnect - as our interviews found that students spoke more around those they knew well. 
+![Student Profiles & Friend system](https://github.com/dilsp-j/DECO3500-33G7/blob/main/WikiContent/High-Fidelity%20Mock-up/User%20profile.png?raw=true)
 
 **6. AR Avatars**
 
 Each student will be represented by an AR avatar, functioning similar to Memojis on iOS. These avatars will be able to track students’ facial expressions without requiring them to ‘turn on their camera’, something which our interview results found students were reluctant to do. This will enable more natural conversations between students while also allowing tutors/teachers to gain visual feedback. Users will only have the option to use either AR avatars or their video feed; this is to ensure that social presence and student engagement is maintained without requiring students to have their face visible.
-
 
 # Limitations 
