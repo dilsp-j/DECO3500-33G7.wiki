@@ -63,5 +63,8 @@ The key insights overview of Interview: (overview summary)
 
 **Social Tables:** Below is an updated mock-up of the Hub Space based on student feedback in testing that it was not clear what the Social Tables were or what the ‘+’ button did.
 
+**High-fidelity Mock-up**
+
+
 
 # Limitations 
