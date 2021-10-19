@@ -5,17 +5,21 @@ While initially formed as a six person group, we currently have seven members. B
 
 # Team Member Responsibility  
 
-**Team Members**
-1. Team Leader Julian Sunde (45302899)
+**1. Team Leader Julian Sunde (45302899)**
 
 As team leader, I managed team organisation and task distribution during the semester. I contributed some of our initial Literature Reviews from my previous individual assessment, from there I took part in the collection of initial interview results by interviewing 1 student and 2 staff using the questions we all came up with. I also completed the heuristic evaluation of Microsoft Teams. For the proposal, I worked with Eileen to compile the research to that point for key insights. I then made most of our mock-ups and worked with the team to finalise design specifications. I also worked with Calvin to create our Figma prototype for testing, and again tested/interviewed 1 student and 1 tutor. Lastly, I coded the Story Space, Pictionary and Reward Store for our proof-of-concept website prototype.
 
-2. Zhen Zhou (46225678)
-3. Kwong Kit Tsang [Ivan] (45067330)
-4. Calvin John Shaji (45570858)
-5. Jie Hu [Eileen] (44188694)
+**2. Zhen Zhou (46225678)**
 
-6. Richard Watson (47087444)
+**3. Kwong Kit Tsang [Ivan] (45067330)**
+
+**4. Calvin John Shaji (45570858)**
+
+My individual literature reviews did not contribute directly to the team, however the group watching research did come handy when conceptualizing potential solutions in our domain and help gain a deeper understanding about the movie space in our concept prototype. For the team, I then conducted 1 literature review and 2 interviews with teachers. I also took the key insights from everyone's initial interviews to form an insights doc. For the proposal, I worked with Richard and Jing to produce the Design Opportunities and Justification section where I supported our initial ideas with conducted research. I assisted Julian in completing the initial prototype for testing. I tested it with one student, however, due to lack of availability of tutors for testing at the time, I didn't have the opportunity to do any additional tests. After the testing, I contributed a document in response to the "Designing for Locational Dependencies" Framework. For our proof-of-concept website prototype, I coded the Movie Space and Social Tables. I also assisted Ivan in establishing connection between Unity and android for showcasing our AR Avatar functionality.
+
+**5. Jie Hu [Eileen] (44188694)**
+
+**6. Richard Watson (47087444)**
 
 I contributed several reviews on relevant academic literature (my work was directly related to this field) and conducted interviews with a tutor and student, which I then analysed for themes and values. I researched and found a set of heuristics related to social internet services and then used them to evaluate Miro. During a short period of ideation, I suggested the three main ideas for our concept (AR avatars, online social hub and  rewards system) which I then added into the Design Opportunities & Justification    section which I produced with Calvin and Jing in the proposal. 
 I conducted some further background research on relevant areas, helped create stage two interview questions and conducted an interview with a tutor and a student along with a Think Aloud evaluation with the student.
