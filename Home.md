@@ -39,11 +39,14 @@ My individual literature reviews did not directly contribute to the team, but I 
 
 We are planning to break this project into five main phases which would help us to keep on track and create smaller goals to be done to finish the tasks more efficiently. 
 
-The five main phases are going to be:
-1. Initial Design concept & Requirements
-2. First stage of Prototype Building 
-3. User Testing and Evaluation
-4. Prototype Improvement and Further Evaluation
-5. Final Prototype Deployment 
+The six main phases are going to be:
+1. Domain research and gathering evidence from user interviews and academic studies. 
+2. Initial System Design concept & Requirements
+3. First stage of Prototype Building 
+4. User Testing and Evaluation
+5. Prototype Improvement and Further Evaluation
+6. Final Prototype Deployment 
  
 # Stand-up Meeting
+
+We use Google Doc to manage and document in each system development stage, including academic studies, interviews  
