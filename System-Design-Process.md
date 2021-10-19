@@ -93,6 +93,7 @@ When designing these spaces compared to the Social Tables, we put particular emp
 **4. Reward System**
 
 Students will receive ‘currency’ as a reward for attending and participating in tutorial class sessions. All students will receive currency for attendance, but additional participation-based rewards will require the involvement of the tutors/teachers - something which likely requires more research through future interviews. This currency would then be used to purchase cosmetic accessories for students’ AR avatars or game experiences, the aim being to improve student engagement in their studies online. Rewards would have varying prices providing students the choice of buying many cheap or a few expensive items. A ‘random item’ option would also be included for students who would like to chance getting an expensive item, rather than saving up. We chose to have the currency be distributed in class and the rewards to be cosmetic rather than giving currency in the games to avoid students neglecting their studies for the social games. 
+![Reward system](https://github.com/dilsp-j/DECO3500-33G7/blob/main/WikiContent/High-Fidelity%20Mock-up/Reward%20system.png?raw=true)
 
 **5. Student Profiles & Friend System**
 
