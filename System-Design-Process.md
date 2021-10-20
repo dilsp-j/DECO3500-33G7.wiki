@@ -13,6 +13,8 @@ There are three system design concepts in conclusion:
 
 # Three system concepts against Ethical Framework
 
+We have complied with the "Designing for Locational Dependencies" Framework along with the "Ethical Framework" introduced in the semester, to help us think about what we'd need to consider for creating a playful, interactive experience and to understand how the location of our users can impact the way they engage in that experience. As we conducted regular team meetings, we addressed most of the concerns raised by the frameworks, without explicitly knowing they were topics in the framework. One thing we hadn't considered at the time was the branding of our experience, which we worked upon. We came up with the name "Study Bridge" as the team agreed that it best captured the essence of the experience we want to impart through our website and how it's meant to reach our target audience including tutors and students. The ethical framework also helped us to consider concerns of student privacy in our website, which is a public social platform. We had to address concerns about user privacy so that their personal data is secure.
+
 Due to the word limit in Wiki page, below is a link to the detailed evaluation against the ethical framework
 
 [Evaluation against the ethical framework (Google Doc)](https://drive.google.com/drive/folders/1zDAWCSYU_4w9OfRK9iwiKQ-lug2xyXIf)
