@@ -10,6 +10,7 @@ While initially formed as a six person group, we currently have seven members. B
 As team leader, I managed team organisation and task distribution during the semester. I contributed some of our initial Literature Reviews from my previous individual assessment, from there I took part in the collection of initial interview results by interviewing 1 student and 2 staff using the questions we all came up with. I also completed the heuristic evaluation of Microsoft Teams. For the proposal, I worked with Eileen to compile the research to that point for key insights. I then made most of our mock-ups and worked with the team to finalise design specifications. I also worked with Calvin to create our Figma prototype for testing, and again tested/interviewed 1 student and 1 tutor. Lastly, I coded the Story Space, Pictionary and Reward Store for our proof-of-concept website prototype.
 
 **2. Zhen Zhou (46225678)**
+I conducted interviews with students at the beginning of the project, and then assisted Jing with the initial prototyping. Then I collected users' comments and suggestions about the prototype and organized them briefly. I also suggested adding badges to the personal interface to help users showcase themselves.
 
 **3. Kwong Kit Tsang [Ivan] (45067330)**
 
