@@ -55,18 +55,15 @@ We decided to use Think Aloud and User Interview evaluation methods for both stu
 
 [Stage 2 Tasks & Interview Questions (Google Doc)](https://docs.google.com/document/d/11P72M60B_WZeOMh1ulft4VnjGLBQ--2yESUGty_W_s4/edit#heading=h.u3x1fah9cmum)
 
-The overall features rankings from Student Interviews:
+**The key insights overview of Think Aloud:** 
+
+Overall, most of the users were able to determine how to complete the tasks. However, the main issues that we have found from both students and educators' interview result is that the '2D virtual cafe' is not clear. Users are confused where they need to click and join in the discussion table. One of the noticeable confusion was with the 'Friends' list which they couldn't initially find on the prototype. 
+
+[Think Aloud Key Insights of students & Educators (Google Doc)](https://drive.google.com/drive/folders/1rZ-WCQc2VY_quoVzSUP1Flax-ICVClxu)
+
+**The key insights overview of Interview:**
 
 
-[The overall features rankings from student interviews (Google Doc)](https://docs.google.com/document/d/14A3fvuiYQaVKPYb3QzbNd4Q5HIgRox_U1cKJSDbeM6I/edit#heading=h.6fwzvg1wuxbg)
-
-The key insights overview of Think Aloud: (overview summary)
-
-[Think Aloud Key Insights of students (Google Doc)](https://docs.google.com/document/d/19EO81OUjMHGLeOCKVku9StT8Gq4AdX3NYruHddHkEsk/edit)
-
-[Think Aloud Key Insights of educators (Google Doc)](https://drive.google.com/drive/folders/1VySMK4qC8VqSLQ6Ll8RDhh1UzDuLdkNt)
-
-The key insights overview of Interview: (overview summary)
 
 [User Interview Key Insights of students (Google Doc)](https://docs.google.com/document/d/1CwCLShS6qIg6iS-m7C0dMc09mJk3CCgCVHTe3FcOE4g/edit)
 
