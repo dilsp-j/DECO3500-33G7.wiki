@@ -1,11 +1,18 @@
-# Research & Requirements
+# Problem Space
 
-**Literature Reviews**
-We completed a number of literature reviews to learn more about the online education space - particularly potential issues and solution approaches. The reviews are a combination of individual work from the Domain Research assignment and new literature reviews based on our revised group domain. The full results of this can be found in the link below.
+We have identified our domain as improving socialisation, communication and student motivation within the online learning space. To better understand this problem space, and to identify potential design opportunities, we conducted initial Domain Research by completing literature reviews, critiques of existing solutions, and exploratory interviews with users.
+
+# Domain Research
+
+### Literature Reviews
+
+We completed a number of literature reviews to learn more about the online education space - particularly potential issues and solution approaches. The reviews are a combination of individual work from the Domain Research assignment and new literature reviews based on our revised group domain. From completing these reviews, we were able to identify student motivation and self-organisation as key issues in the space [3], as well as the fact that students prefering using external tools, such as Facebook, over university provided forums [4]. We also identified two potential solution directions - a reward system to improve motivation [7, 8] and synchronous peer learning [5]. Below you can view our Proposal to see a more in-depth summary of our insights, as well as the document containing all our literature reviews for the project.
+
+[Proposal (Includes citation references) [Google Doc]](https://docs.google.com/document/d/1gSFSXUN_vVrR4G1xBu6usPh6cvdHBR25dz-psOLFwHg/edit?usp=sharing)
 
 [Literature Reviews (Google Doc)](https://docs.google.com/document/d/1eAZj271yMAQSMiwqZWjkUPKPefGeAMDj_yEO5BTj8xM/edit?usp=sharing)
 
-**Critiques of Existing Solutions**
+### Critiques of Existing Solutions
 
 In addition to literature reviews, we have also done a number of critiques of existing solutions found in the market, including Zoom,Ed Discussion, Miro, Discord, Microsoft Teams, and Gather Town. For this, we used several heuristics frameworks along with personal opinion. 
 
@@ -17,7 +24,7 @@ Due to time constraints, we weren't able to settle on a single format, but we di
 
 [Heuristics Folder (Google Drive)](https://drive.google.com/drive/folders/1vrBnQtcfmQHRI7BWSvLqrmYo_RmhGTsx?usp=sharing)
 
-**Initial Interviews**
+### Initial Interviews
 
 To gain a more personal experience-based understanding of the domain and its issues, we also conducted interviews with students, teachers, and tutors. Below are the topic questions we used to inform our interview discussions:
 
@@ -47,7 +54,7 @@ For instance, with Zoom, one of the major issues for concern were students turni
 
 [Exploratory Interview Data Folder (Google Drive)](https://drive.google.com/drive/folders/1HvZhhz-tY8ufmMq22FDwRKMMAXlR74vG?usp=sharing)
 
-# Problem & Design opportunity 
+# Design Opportunity 
 
 So far, we have conducted critiques of existing solutions like Zoom, Ed Discussions, Miro, Discord and MS Teams. All the aforementioned platforms have helped users to collaborate in meaningful ways that allowed education to continue via online spaces. They each have their own pros and cons, but we tried to focus on the cons to understand how they could’ve possibly hindered the ability to make good social interactions. 
 
