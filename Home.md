@@ -36,19 +36,21 @@ Finally I coded the Hub page and Teaching space schedule and produced the A2 pos
 **7. Jing Feng (45722853)**
 
 My individual literature reviews did not directly contribute to the team, but I have conducted an interview with a student and conducted insights about it. According to the research I found,  I used a set of heuristics evaluation theories to evaluate Ed discussion on its interface and features. For the proposal, I worked with Richard and Calvin to produce the Design Opportunities and Justification section where I complete the evaluation of existing solutions. I completed the initial prototype using Axure including the homepage, social table, tutorial space, and the fun game.  I helped test Julian's prototype with one student and one teacher. Based on that I completed my think-aloud evaluation. After that, I completed the evaluation against the ethical framework based on the social mobile theory. Finally, I coded the initial version of  the whiteboard space, and everything about the tutorial space including features like Share screen, Ask a question and Raise hand.
-
-# Our Plan of Work 
-
-We are planning to break this project into five main phases which would help us to keep on track and create smaller goals to be done to finish the tasks more efficiently. 
-
-The six main phases are going to be:
-1. Domain research and gathering evidence from user interviews and academic studies. 
-2. Initial System Design concept & Requirements
-3. First stage of Prototype Building 
-4. User Testing and Evaluation
-5. Prototype Improvement and Further Evaluation
-6. Final Prototype Deployment 
  
-# Stand-up Meeting
+# Stand-Up Meetings
 
-We use Google Doc to manage and document in each system development stage, including academic studies, interviews  
+**Week 8 Stand-Up**
+
+For this stand-up presentation, we gave a walkthrough of our then-current Axure Cloud non-functional prototype. While doing so, we summarised our design desicions and the research which informed it.
+
+![Axure Prototype Hub Page](https://github.com/dilsp-j/DECO3500-33G7/blob/main/WikiContent/Axure1.png)
+
+The main feedback we received was to consider our AR Avatars through a more formal lens. We had not considered how they would impact on online assessments or other serious discussions. This informed our decision to add video feed support and to standardise the AR Avatars as all being human. You can view our Axure Cloud prototype below.
+
+[Axure Cloud Prototype (Web)](https://v5d08h.axshare.com)
+
+**Week 10 Stand-Up**
+
+For this stand-up, we summarised our evaluation of the Design for Location Framework, we reported the results of user testing and interviews with our Figma prototype, and we discussed our then-upcoming challenges with implementing AR Avatars for our final prototype. The only key feedback we received from this stand-up was to contact one of the tutors for more help with using AR.
+
+[Stand-Up Presentation (Google Slides)](https://docs.google.com/presentation/d/1S9-B1pWDVxOyn1UOG_hVQcycrqe_HlHD/edit?usp=sharing&ouid=114139655865972793403&rtpof=true&sd=true)
