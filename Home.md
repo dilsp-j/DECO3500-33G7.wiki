@@ -3,9 +3,9 @@ While initially formed as a six person group, we currently have seven members. B
 
 [3+3=G7 Team Contract (Google Doc)](https://docs.google.com/document/d/1U8wa6ky3Z0WowN6D1DvgD7QwOE-uNpEKdq2drZek4RQ/edit?usp=sharing)
 
-# Team Member Responsibility  
+Below is a summary of the work completed across the semester by each of our team members, these tasks were assigned and managed by using Facebook Messenger, Discord, and our shared Google Drive.
 
-**1. Team Leader Julian Sunde (45302899)**
+**1. Julian Sunde (45302899) - Team Leader**
 
 As team leader, I managed team organisation and task distribution during the semester. I contributed some of our initial Literature Reviews from my previous individual assessment, from there I took part in the collection of initial interview results by interviewing 1 student and 2 staff using the questions we all came up with. I also completed the heuristic evaluation of Microsoft Teams. For the proposal, I worked with Eileen to compile the research to that point for key insights. I then made most of our mock-ups and worked with the team to finalise design specifications. I also worked with Calvin to create our Figma prototype for testing, and again tested/interviewed 1 student and 1 tutor. Lastly, I coded the Story Space, Pictionary and Reward Store for our proof-of-concept website prototype.
 
