@@ -36,16 +36,18 @@ Finally I coded the Hub page and Teaching space schedule and produced the A2 pos
 **7. Jing Feng (45722853)**
 
 My individual literature reviews did not directly contribute to the team, but I have conducted an interview with a student and conducted insights about it. According to the research I found,  I used a set of heuristics evaluation theories to evaluate Ed discussion on its interface and features. For the proposal, I worked with Richard and Calvin to produce the Design Opportunities and Justification section where I complete the evaluation of existing solutions. I completed the initial prototype using Axure including the homepage, social table, tutorial space, and the fun game.  I helped test Julian's prototype with one student and one teacher. Based on that I completed my think-aloud evaluation. After that, I completed the evaluation against the ethical framework based on the social mobile theory. Finally, I coded the initial version of  the whiteboard space, and everything about the tutorial space including features like Share screen, Ask a question and Raise hand.
- 
-# Stand-Up Meetings
 
-Our group decided to use Google Drive to manage our documentations, including initial observations from surveys, academic studies, interview, design process and functioning websites. Below is a link to our Google Drive：
+### Team Organisation
 
-[Deco3500 (Google Slides)](https://drive.google.com/drive/folders/17KgFh0ewSaMvBgX6seZRxVEyCYTjazLP)
+Our group decided to use Google Drive to manage our documentations, including initial observations from surveys, academic studies, interview, design process and functioning websites. Below is a link to our Google Drive.
 
-For communication, we decided to use Discord for group meetings every time and Facebook message for group chatting, Below is a link to our Day-to-Day meeting record:
+[Team 3+3=G7 Google Drive](https://drive.google.com/drive/folders/17KgFh0ewSaMvBgX6seZRxVEyCYTjazLP)
+
+For communication, we decided to use Discord for group meetings every time and Facebook Messenger for group chatting, Below is a link to our day-to-day meeting record.
 
 [Meeting Record (Miro)](https://miro.com/app/board/o9J_loxclfs=/?invite_link_id=898548794178)
+ 
+# Stand-Up Meetings
 
 **Week 8 Stand-Up**
 
