@@ -39,6 +39,14 @@ My individual literature reviews did not directly contribute to the team, but I 
  
 # Stand-Up Meetings
 
+Our group decided to use Google Drive to manage our documentations, including initial observations from surveys, academic studies, interview, design process and functioning websites. Below is a link to our Google Drive：
+
+[Deco3500 (Google Slides)](https://drive.google.com/drive/folders/17KgFh0ewSaMvBgX6seZRxVEyCYTjazLP)
+
+For communication, we decided to use Discord for group meetings every time and Facebook message for group chatting, Below is a link to our Day-to-Day meeting record:
+
+[Meeting Record (Miro)](https://miro.com/app/board/o9J_loxclfs=/?invite_link_id=898548794178)
+
 **Week 8 Stand-Up**
 
 For this stand-up presentation, we gave a walkthrough of our then-current Axure Cloud non-functional prototype. While doing so, we summarised our design desicions and the research which informed it.
